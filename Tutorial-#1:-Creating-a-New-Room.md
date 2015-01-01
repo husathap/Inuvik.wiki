@@ -7,7 +7,7 @@ Since Inuvik is an adventure game engine, you definitely want to create a new ro
 
     class SecondRoom < Room
 
-	def initialize
+        def initialize
 		super
 		
 		# Pre-Entrance Dialog definition
@@ -48,5 +48,5 @@ Since Inuvik is an adventure game engine, you definitely want to create a new ro
 					end
 					d.start
 				})
-	end
+        end
     end
