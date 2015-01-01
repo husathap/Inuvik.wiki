@@ -23,6 +23,6 @@ You can get the image by using:
 
     Resource.loaded_images[:mileycyrus]
 
-So, here is how you can make an image usable for all Room and for all circumstances.
+So now, you can use the image wherever you like. You won't need to reload the object over and over again.
 
 Since we are talking about resources, we may also want to change the title screen and the loading screen. Although I think that my title screen and my loading screen are the best ones ever in the existent, you are free to change them. Simply editing the PNG files title.png and loading.png to get what you want. Note that files must be PNG or you will need to edit the core code which is yucky.
