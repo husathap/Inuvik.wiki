@@ -81,7 +81,7 @@ DialogBranch has the following function for you to make a Dialog:
 
 - background(image): Change the background to Gosu::Image specified in image, or if the argument is actually a file path string, load the image and change the background to it.
 - text_input(var_name, is_temp, question): Ask the player for a text input and store it in either Resource.temp_vars or Resource.save_vars based on whether is_temp is true or not. question is an accompanying text for the input. Resource.save_vars is useless for now since I/O still hasn't been implemented.
-- decision(var_name, is_temp, answer_array): Ask the player to select a predetermined choice and store it in either Resource.temp_vars or Resource.save_vars based on whether is_temp is true or not. Resource.save_vars is useless for now since I/O still hasn't been implemented. answer_array is a String array filled the choices. Note that When a selection is made, it is the index number that is stored, not the answer_array's elements.
+- decision(var_name, is_temp, answer_array): Ask the player to select a predetermined choice and store it in either Resource.temp_vars or Resource.save_vars based on whether is_temp is true or not. Resource.save_vars is useless for now since I/O still hasn't been implemented. answer_array is a String array filled the choices. Note that when a selection is made, it is the index number that is stored, not the answer_array's elements.
 - alert(text): Show text onto the screen.
 - speak(text): Identical to alert(text) except that the text is displayed in a different style.
 - play_song(song_path): Play a song by streaming the song found in song_path.
