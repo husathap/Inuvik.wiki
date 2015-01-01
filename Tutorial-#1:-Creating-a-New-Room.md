@@ -34,7 +34,7 @@ Since Inuvik is an adventure game engine, you definitely want to create a new ro
 			
            add_event(:girl, 500, 250, @girl1_image, lambda {
                d = DialogBranch.new
-	       if not Resource.temp_vars.key?(:guy_spoken)
+               if not Resource.temp_vars.key?(:guy_spoken)
                    d.speak("Sally: Hi! My name is Sally. I am Max's more mature sister.")
                    d.play_song("./res/song/boss.ogg")
                    d.speak("Sally: My scatterbrained brother should be somewhere else right now, but he forgets.")
@@ -45,6 +45,6 @@ Since Inuvik is an adventure game engine, you definitely want to create a new ro
                    d.speak("Sally: I see. My brother's gone. Thanks for reminding him.")
                end
                d.start
-          })
+           })
         end
     end
