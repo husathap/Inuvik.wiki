@@ -1,4 +1,4 @@
-Since Inuvik is an adventure game engine, you definitely want to create a new room. In the base engine, you should already have 2 rooms for you to look at. You should first play through the game before moving with this tutorial. (Don't worry, the game is very short and will take you less than 5 minutes to complete it.) After you have played the game, we will go through Sally's room code to see what is going on. (Sally's room class can be found in ./lib/room/second.rm.) Here is her room's entire code:
+Since Inuvik is an adventure game engine, you definitely want to create a new room. In the base engine, you should already have 2 rooms for you to look at. You should first play through the game before moving with this tutorial. (Don't worry, the game is very short and will take you less than 5 minutes to complete it.) After you have played the game, we will go through Sally's room code to see what is going on. (Sally's room class can be found in ./lib/room/second.rm.) If you are stuck on certain part, you should also consult Gosu documentation as well. Here is her room's entire code:
 
     require 'gosu'
     require './lib/scene'
@@ -48,6 +48,8 @@ Since Inuvik is an adventure game engine, you definitely want to create a new ro
            })
         end
     end
+
+Note that Sally's room is a singleton class and it inherits from Room. If you want to create your own room, you will to create a similar class. This tutorial will let you get started on creating your own room.
 
 We will analyze the code part by part. Here is the first part:
 
